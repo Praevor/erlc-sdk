@@ -1,9 +1,11 @@
 {
   "name": "erlc-sdk",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "description": "A basic SDK for the ERLC API",
   "main": "dist/index.js",
-  "files": ["dist"],
+  "files": [
+    "dist"
+  ],
   "repository": "git+https://github.com/Praevor/erlc-sdk.git",
   "scripts": {
     "build": "tsc",
