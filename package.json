@@ -3,10 +3,12 @@
   "version": "0.0.1",
   "description": "A basic SDK for the ERLC API",
   "main": "dist/index.js",
+  "files": ["dist"],
   "repository": "git+https://github.com/Praevor/erlc-sdk.git",
   "scripts": {
     "build": "tsc",
-    "lint": "eslint src"
+    "lint": "eslint src",
+    "prepublishOnly": "pnpm build"
   },
   "keywords": [],
   "author": "",
