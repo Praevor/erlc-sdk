@@ -1,10 +1,8 @@
 /** @internal */
 export class Client {
     key: string;
-    requestInterval: number;
 
-    constructor (key: string, requestInterval: number = 5100) {
+    constructor (key: string) {
         this.key = key;
-        this.requestInterval = requestInterval;
     }
 }
