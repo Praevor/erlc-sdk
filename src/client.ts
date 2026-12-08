@@ -4,9 +4,14 @@ import { sendRequest } from "./sendRequest.js";
 export class Client {
     key: string;
 
-    constructor (key: string) {
+    private constructor (key: string) {
         this.key = key;
-        this.testKey()
+    }
+
+    static async create(key: string) {
+        const client = new Client(key);
+        await client.testKey();
+        return client;
     }
 
     private async testKey() {
